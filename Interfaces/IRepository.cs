@@ -12,7 +12,7 @@ namespace ProjetoAula04.Interfaces
     /// <typeparam name="T">Tipo genérico que representa a entidade</typeparam>
     public interface IRepository<T>
     {
-        void Add(T entity);
+        void Adicionar(T entity);
         void Update(T entity);
         void Delete(T entity);
 
