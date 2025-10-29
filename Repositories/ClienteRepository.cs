@@ -14,7 +14,7 @@ namespace ProjetoAula04.Repositories
 {
     public class ClienteRepository : IRepository<Cliente>
     {
-        public void Add(Cliente entity)
+        public void Adicionar(Cliente entity)
         {
             try
             {

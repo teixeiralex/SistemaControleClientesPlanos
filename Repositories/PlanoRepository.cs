@@ -14,7 +14,7 @@ namespace ProjetoAula04.Repositories
 {
     public class PlanoRepository : IRepository<Plano>
     {
-        public void Add(Plano entity)
+        public void Adicionar(Plano entity)
         {
             using (var connection = new SqlConnection(AppSettings.ConnectionString))
             {

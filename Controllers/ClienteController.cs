@@ -41,7 +41,7 @@ namespace ProjetoAula04.Controllers
 
                 if (_planoRepository.GetById(cliente.IdPlano) != null)
                 {
-                    _clienteRepository.Add(cliente);
+                    _clienteRepository.Adicionar(cliente);
                     Console.WriteLine("\nCLIENTE CADASTRADO COM SUCESSO!");
                 }
                 else

@@ -31,7 +31,7 @@ namespace ProjetoAula04.Controllers
                 Console.Write("NOME DO PLANO.....: ");
                 plano.Nome = Console.ReadLine();
 
-                _planoRepository.Add(plano);
+                _planoRepository.Adicionar(plano);
 
                 Console.WriteLine("\n PLANO CADASTRADO COM SUCESSO!");
             }
